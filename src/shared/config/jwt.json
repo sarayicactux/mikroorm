@@ -1,0 +1,72 @@
+{
+  "test": {
+    "ACCESS_TOKEN": {
+      "secretKey": "Jdq2eoQHYw$E$XjwYX5D1VLp$QWaQ&",
+      "REFRESHABLE": {
+        "signOptions": {
+          "algorithm": "HS256",
+          "expiresIn": 18000
+        }
+      },
+      "PERMANENT": {
+        "signOptions": {
+          "algorithm": "HS256"
+        }
+      }
+    },
+    "REFRESH_TOKEN": {
+      "secretKey": "&D6lWV^b&k$wJlmVr7lk1f$aGb3!kN",
+      "signOptions": {
+        "algorithm": "HS256",
+        "expiresIn": 240
+      }
+    }
+  },
+  "development": {
+    "ACCESS_TOKEN": {
+      "secretKey": "^35e27AhVSl8*SyoA4&s93I@Dg%yOJ",
+      "REFRESHABLE": {
+        "signOptions": {
+          "algorithm": "HS256",
+          "expiresIn": 18000
+        }
+      },
+      "PERMANENT": {
+        "signOptions": {
+          "algorithm": "HS256"
+         
+        }
+      }
+    },
+    "REFRESH_TOKEN": {
+      "secretKey": "s$#4b0d&@Tc4u0OQ&h0JJubPIF8Dp*",
+      "signOptions": {
+        "algorithm": "HS256",
+        "expiresIn": 5184000
+      }
+    }
+  },
+  "production": {
+    "ACCESS_TOKEN": {
+      "secretKey": "gPZREVm$2Z3S9iPauJ5OgHqh",
+      "REFRESHABLE": {
+        "signOptions": {
+          "algorithm": "HS256",
+          "expiresIn": 1800
+        }
+      },
+      "PERMANENT": {
+        "signOptions": {
+          "algorithm": "HS256"
+        }
+      }
+    },
+    "REFRESH_TOKEN": {
+      "secretKey": "BBGzS#PYzeAAEbTiMzF6cQV@",
+      "signOptions": {
+        "algorithm": "HS256",
+        "expiresIn": 5184000
+      }
+    }
+  }
+}
